@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻d传媒_短视频内容制作与品牌传播_城市影像创意机构</title>
+<meta name="description" content="麻d传媒是一家专注短视频内容制作、品牌视觉传播与城市影像创意的内容机构，用真实镜头语言讲好品牌故事。">
+<meta name="keywords" content="麻d传媒,短视频内容制作,品牌传播,城市影像创意">
+<meta name="author" content="麻d传媒">
+<meta property="og:title" content="麻d传媒_短视频内容制作与品牌传播_城市影像创意机构">
+<meta property="og:description" content="麻d传媒以短视频内容制作与品牌传播为核心，专注城市影像创意与真实叙事的视觉表达。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5bd3;
+  --brand-deep:#1c3a8f;
+  --brand-soft:#e8eefc;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e9;
+  --ink:#16203a;
+  --ink-2:#3d4863;
+  --muted:#6b7590;
+  --line:#dde3ee;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,58,143,.10);
+  --shadow-lg:0 18px 50px rgba(28,58,143,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;color:var(--ink)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+.section{padding:4.5rem 0}
+.section-sm{padding:3rem 0}
+.eyebrow{
+  display:inline-block;
+  font-size:.78rem;
+  letter-spacing:.18em;
+  color:var(--brand);
+  background:var(--brand-soft);
+  padding:.35em 1em;
+  border-radius:999px;
+  margin-bottom:1rem;
+  font-weight:600;
+}
+.section-head{max-width:760px;margin-bottom:2.5rem}
+.section-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin-bottom:.7rem}
+.section-head p{color:var(--muted);margin:0}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:saturate(160%) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;height:68px;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:var(--shadow);
+}
+.logo small{display:block;font-weight:500;font-size:.66rem;color:var(--muted);letter-spacing:.2em}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{
+  padding:.5rem .85rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav-links a.active{color:var(--brand);font-weight:600;background:var(--brand-soft)}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:11px;
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:19px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 480px at 82% -8%,rgba(255,122,69,.22),transparent 62%),
+    radial-gradient(900px 520px at 8% 6%,rgba(47,91,211,.24),transparent 60%),
+    linear-gradient(180deg,#eef3fe 0%,#f6f8fd 72%);
+  padding:4.5rem 0 4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero h1{
+  font-size:clamp(2rem,5vw,3.15rem);
+  letter-spacing:.01em;
+  margin-bottom:1.1rem;
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 52%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em;margin-bottom:1.8rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.85rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78em 1.55em;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus-visible{box-shadow:var(--shadow-lg);transform:translateY(-2px);outline:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);outline:none}
+.hero-media{position:relative}
+.hero-media .main-img{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:6px solid #fff;
+}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:14px;
+  padding:.85rem 1.1rem;box-shadow:var(--shadow);display:flex;gap:.8rem;align-items:center;
+  border:1px solid var(--line);
+}
+.hero-badge strong{font-size:1.35rem;color:var(--brand);line-height:1}
+.hero-badge span{font-size:.78rem;color:var(--muted);line-height:1.4}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2.4rem;
+}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:13px;padding:.9rem 1rem}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.8rem;color:var(--muted)}
+
+/* ---------- Cards / Grid ---------- */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d6f4}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:1.25rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:1.06rem;margin-bottom:.5rem}
+.card p{font-size:.9rem;color:var(--muted);margin:0 0 1rem}
+.card .meta{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;font-size:.75rem;color:var(--muted)}
+.tag{background:var(--brand-soft);color:var(--brand-deep);padding:.22em .7em;border-radius:999px;font-weight:600}
+
+/* ---------- About / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.split .media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff}
+.about-list{display:grid;gap:1rem;margin-top:1.4rem}
+.about-list li{
+  display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:13px;padding:1rem 1.15rem;
+  transition:border-color .2s,transform .2s;
+}
+.about-list li:hover{border-color:var(--brand);transform:translateX(4px)}
+.about-list .ico{
+  flex:0 0 40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:1rem;
+}
+.about-list h4{font-size:.98rem;margin-bottom:.15rem}
+.about-list p{margin:0;font-size:.85rem;color:var(--muted)}
+
+/* ---------- Services ---------- */
+.svc{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.5rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.svc:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d6f4}
+.svc .num{
+  font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.16em;margin-bottom:.7rem;display:block;
+}
+.svc h3{font-size:1.08rem;margin-bottom:.55rem}
+.svc p{font-size:.88rem;color:var(--muted);margin:0}
+.svc ul{margin-top:.9rem;display:grid;gap:.4rem}
+.svc li{font-size:.84rem;color:var(--ink-2);padding-left:1.1rem;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--brand)}
+
+/* ---------- Works filter ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;margin-bottom:1.8rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4em 1em;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem}
+.search-box input{border:0;background:transparent;font-size:.9rem;outline:none;width:11rem;color:var(--ink);font-family:inherit}
+.search-box span{color:var(--muted);font-size:.95rem}
+.empty{display:none;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:14px;padding:2.2rem 1rem;font-size:.92rem}
+
+/* ---------- News ---------- */
+.news-item{
+  display:grid;grid-template-columns:100px 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand);transform:translateX(4px)}
+.news-date{font-size:.82rem;color:var(--brand-deep);font-weight:700;letter-spacing:.04em}
+.news-item h3{font-size:1rem;margin-bottom:.2rem}
+.news-item p{font-size:.85rem;color:var(--muted);margin:0}
+.news-item .more{font-size:.8rem;color:var(--accent);font-weight:600;white-space:nowrap}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:0 1.25rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:1.05rem 0;font-weight:600;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand);font-weight:400;transition:transform .25s;line-height:1;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{padding:0 0 1.1rem;font-size:.9rem;color:var(--muted)}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#4a7ae8);
+  color:#fff;border-radius:22px;padding:3rem 2.2rem;text-align:center;
+  position:relative;overflow:hidden;box-shadow:var(--shadow-lg);
+}
+.cta::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,122,69,.55),transparent 68%);
+  right:-90px;bottom:-140px;
+}
+.cta h2{color:#fff;font-size:clamp(1.4rem,3.2vw,1.95rem);margin-bottom:.7rem}
+.cta p{color:rgba(255,255,255,.86);max-width:36em;margin:0 auto 1.7rem;font-size:.96rem}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.cta .btn-ghost:hover,.cta .btn-ghost:focus-visible{background:rgba(255,255,255,.14);border-color:#fff;color:#fff}
+
+/* ---------- Comments ---------- */
+.comments{display:grid;gap:1rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.3rem;
+}
+.comment .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+.avatar{
+  width:36px;height:36px;border-radius:50%;flex:0 0 36px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:700;font-size:.85rem;
+}
+.comment .who b{font-size:.9rem}
+.comment .who time{font-size:.74rem;color:var(--muted)}
+.comment p{font-size:.9rem;color:var(--ink-2);margin:0 0 .7rem}
+.actions{display:flex;gap:1.1rem;align-items:center;font-size:.82rem;color:var(--muted)}
+.actions button{
+  border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  padding:.2rem .1rem;border-radius:6px;transition:color .2s;
+}
+.actions button:hover,.actions button:focus-visible{color:var(--brand);outline:none}
+.actions button.liked{color:var(--accent);font-weight:600}
+.actions button.saved{color:var(--brand);font-weight:600}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.25rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;box-shadow:var(--shadow-lg);
+  max-width:calc(100% - 2rem);text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Footer ---------- */
+footer.site{
+  background:#121a30;color:#c3cbe0;padding:3.5rem 0 1.6rem;margin-top:1rem;
+}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:1rem;letter-spacing:.02em}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site p{font-size:.86rem;color:#9aa5bf;line-height:1.8}
+footer.site a{color:#c3cbe0;font-size:.88rem;display:inline-block;padding:.18rem 0;transition:color .2s}
+footer.site a:hover,footer.site a:focus-visible{color:#fff;outline:none}
+footer.site ul li{line-height:1.9}
+.foot-logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:1rem}
+.foot-logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;font-size:.85rem}
+.copy{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.6rem;padding-top:1.4rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#7f8aa6;
+}
+
+/* back to top */
+.top-btn{
+  position:fixed;right:1.15rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+  display:grid;place-items:center;box-shadow:var(--shadow);font-size:1.05rem;
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s;z-index:90;
+}
+.top-btn.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.top-btn:hover,.top-btn:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand);outline:none}
+
+/* utility */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+  .hero-media{max-width:560px}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .split{grid-template-columns:1fr;gap:2rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:68px;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    padding:.7rem 1rem 1.1rem;
+    box-shadow:var(--shadow-lg);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem}
+  .burger{display:flex}
+  .section{padding:3.2rem 0}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .hero-badge{position:static;margin-top:1rem;left:auto;bottom:auto}
+  .news-item{grid-template-columns:1fr;gap:.35rem;align-items:flex-start}
+  .news-item .more{justify-self:start}
+  .cta{padding:2.2rem 1.3rem;border-radius:16px}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%}
+  .search-box{width:100%}
+}
+@media (max-width:420px){
+  .foot-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="麻d传媒首页">
+      <span class="mark" aria-hidden="true">麻d</span>
+      <span>麻d传媒<small>CONTENT &amp; IMAGE</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">关于我们</a></li>
+        <li><a href="#services">业务能力</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">短视频内容 · 品牌传播 · 城市影像</span>
+        <h1>麻d传媒</h1>
+        <p class="lead">麻d传媒是一家以短视频内容制作为核心的内容机构，围绕品牌传播、城市影像创意与真实人物叙事展开长期创作。我们相信，好的内容不是喊出来的，而是被看进去的——用可信的镜头、清晰的叙事和稳定的交付，帮品牌把想说的话说完整。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#works">查看作品案例</a>
+          <a class="btn btn-ghost" href="#contact">预约内容沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div><b data-count="320">320+</b><span>已完成内容项目</span></div>
+          <div><b data-count="46">46</b><span>长期合作品牌</span></div>
+          <div><b>7×12h</b><span>项目响应机制</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="main-img">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=70" alt="麻d传媒内容团队在城市街头进行短视频拍摄" loading="eager" width="1000" height="680">
+        </div>
+        <div class="hero-badge">
+          <strong>48h</strong>
+          <span>从需求确认<br>到创意提案</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap split">
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="麻d传媒的内容策划与剪辑团队在会议室讨论分镜脚本" loading="lazy" width="900" height="600">
+      </div>
+      <div>
+        <span class="eyebrow">关于麻d传媒</span>
+        <h2>把真实感做成内容的基本功</h2>
+        <p>麻d传媒成立于城市内容快速生长的阶段，从一支三人摄制小组开始，逐步形成策划、拍摄、剪辑、分发协同的完整链路。我们不追求一次性的视觉冲击，更在意内容在真实场景中的说服力：人物是否立得住、情绪是否接得上、信息是否被看懂。</p>
+        <p>在麻d传媒的工作方法里，脚本会上桌前一定会先做一次“反常识检查”——这句话是不是品牌自说自话、这个镜头是不是只为好看而没有信息、这条内容是否能在前三秒让人停下来。正是这些看似琐碎的自问，让麻d传媒的成片在品牌方与观众两端都更容易被接受。</p>
+        <ul class="about-list">
+          <li>
+            <span class="ico" aria-hidden="true">01</span>
+            <div><h4>内容策划前置</h4><p>先定叙事目标，再定镜头语言，避免“拍完再想怎么说”。</p></div>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">02</span>
+            <div><h4>城市实景拍摄</h4><p>依托真实街区、门店与生活场景，让画面自带可信的生活质感。</p></div>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">03</span>
+            <div><h4>稳定交付节奏</h4><p>标准化流程与节点复盘，让内容生产可预期、可复用、可迭代。</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section-sm" id="services" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">业务能力</span>
+        <h2>麻d传媒的四条内容主线</h2>
+        <p>围绕品牌传播与短视频内容制作，我们把能力拆成可组合的模块，既能单点交付，也能长期陪跑。</p>
+      </div>
+      <div class="grid g4">
+        <article class="svc">
+          <span class="num">SERVICE 01</span>
+          <h3>品牌短视频</h3>
+          <p>面向品牌形象与产品卖点的短时长内容，强调前三秒节奏与信息密度。</p>
+          <ul><li>品牌形象片</li><li>产品种草短片</li><li>系列栏目化内容</li></ul>
+        </article>
+        <article class="svc">
+          <span class="num">SERVICE 02</span>
+          <h3>城市影像创意</h3>
+          <p>以街区、门店、公共空间为舞台，记录城市生活的真实切面与人文气质。</p>
+          <ul><li>城市漫游短片</li><li>门店空间纪实</li><li>人物微纪录</li></ul>
+        </article>
+        <article class="svc">
+          <span class="num">SERVICE 03</span>
+          <h3>人物与故事</h3>
+          <p>从访谈结构到情绪落点，帮助品牌把“人”的部分讲得可信而有温度。</p>
+          <ul><li>创始人访谈</li><li>用户故事片</li><li>幕后纪实</li></ul>
+        </article>
+        <article class="svc">
+          <span class="num">SERVICE 04</span>
+          <h3>内容运营支持</h3>
+          <p>围绕发布节奏与数据反馈，持续优化内容结构与选题方向。</p>
+          <ul><li>选题库搭建</li><li>多平台适配剪辑</li><li>内容复盘建议</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品案例</span>
+        <h2>麻d传媒近期内容项目</h2>
+        <p>以下为麻d传媒公开的项目样本，覆盖品牌形象、城市影像与人物故事三条方向。可按标签筛选，也可用关键词检索。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="作品标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="品牌" aria-pressed="false">品牌短片</button>
+          <button class="chip" data-filter="城市" aria-pressed="false">城市影像</button>
+          <button class="chip" data-filter="人物" aria-pressed="false">人物故事</button>
+          <button class="chip" data-filter="门店" aria-pressed="false">门店纪实</button>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <span class="sr-only">搜索作品</span>
+          <input id="workSearch" type="search" placeholder="搜索作品标题或关键词" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-tags="品牌 城市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="麻d传媒为本地餐饮品牌拍摄的菜品特写短视频画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>一碗热的城市清晨</h3>
+            <p>为本地早餐品牌打造的形象短片，用蒸汽与手部动作串起清晨的情绪线，上线后成为门店客流的重要引流内容。</p>
+            <div class="meta"><span class="tag">品牌</span><span class="tag">城市</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="城市 人物">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="麻d传媒城市影像项目中的青年创作者人物纪录画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>城市里的第三空间</h3>
+            <p>围绕咖啡馆与共享空间展开的系列微纪录，记录城市青年如何在公共空间中找到自己的节奏。</p>
+            <div class="meta"><span class="tag">城市</span><span class="tag">人物</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="门店 品牌">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="麻d传媒为零售门店拍摄的空间与商品陈列纪实画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>把店开成一条街的客厅</h3>
+            <p>零售门店空间纪实短篇，从陈列细节到顾客动线，用镜头解释一家店如何成为街区的社交节点。</p>
+            <div class="meta"><span class="tag">门店</span><span class="tag">品牌</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="人物 品牌">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=70" alt="麻d传媒创始人访谈项目中的女性品牌主理人访谈场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>主理人的第一年</h3>
+            <p>品牌主理人访谈短片，围绕“做内容还是做产品”的真实纠结，呈现一个年轻品牌渡过冷启动的过程。</p>
+            <div class="meta"><span class="tag">人物</span><span class="tag">品牌</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="城市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="麻d传媒城市漫游短片中的夜间城市天际线与街道画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>夜行三十公里</h3>
+            <p>城市漫游实验短片，用一条夜跑路线串联城市的不同面貌，探索城市影像创意的叙事空间。</p>
+            <div class="meta"><span class="tag">城市</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="门店 城市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=800&q=70" alt="麻d传媒门店纪实项目中的小店吧台与手冲咖啡操作画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>吧台之后的三分钟</h3>
+            <p>以咖啡师的手部动作为主线的门店纪实，把制作过程中的专注感转译为品牌可靠性的表达。</p>
+            <div class="meta"><span class="tag">门店</span><span class="tag">城市</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">暂无匹配的作品，试试更换标签或搜索词。</div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section-sm" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业观察</span>
+        <h2>来自麻d传媒的内容笔记</h2>
+        <p>我们把日常项目中的方法与判断整理成短文，供品牌方与内容创作者参考。</p>
+      </div>
+      <div class="grid" style="gap:.9rem">
+        <article class="news-item">
+          <div class="news-date">2026.11.18</div>
+          <div>
+            <h3>短视频内容制作的“前三秒”不等于强刺激</h3>
+            <p>麻d传媒在近期项目中验证：稳定的信息钩子比夸张剪辑更能带来完播率提升，尤其适用于城市影像与门店纪实。</p>
+          </div>
+          <span class="more">内容笔记</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.10.26</div>
+          <div>
+            <h3>品牌传播为什么需要“可复用的镜头资产”</h3>
+            <p>一次拍摄产出的素材，若按镜头类型归纳入库，可在后续季度持续复用，降低内容成本并保持视觉一致性。</p>
+          </div>
+          <span class="more">方法分享</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.09.30</div>
+          <div>
+            <h3>城市影像创意的在地性从何而来</h3>
+            <p>不依赖地标，而是捕捉街区的日常细节——这正是麻d传媒在城市影像项目中坚持的取景逻辑。</p>
+          </div>
+          <span class="more">创作观察</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.08.21</div>
+          <div>
+            <h3>人物故事片中的“沉默时间”处理</h3>
+            <p>适当的停顿与呼吸感，让受访者的表达更可信，也让人物故事从信息传递走向情绪共鸣。</p>
+          </div>
+          <span class="more">剪辑思考</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>与麻d传媒合作前，你可能想了解</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <details>
+          <summary>麻d传媒主要承接哪些类型的内容项目？</summary>
+          <div class="a">主要包括品牌短视频、城市影像创意、人物访谈与门店纪实。项目规模从单条短片到季度系列均可承接，具体会依据内容目标与拍摄周期共同确定。</div>
+        </details>
+        <details>
+          <summary>从需求沟通到成片交付通常需要多久？</summary>
+          <div class="a">常规单条短视频在需求确认后约 7 至 12 个工作日完成初稿，复杂系列项目会拆分为多个交付节点。麻d传媒会在提案阶段给出明确的排期表，减少后期等待的不确定感。</div>
+        </details>
+        <details>
+          <summary>拍摄场景可以由我们指定吗？</summary>
+          <div class="a">可以。我们支持品牌指定门店、办公空间或城市街区，同时会基于光线与动线给出取景建议，确保画面与叙事目标一致。</div>
+        </details>
+        <details>
+          <summary>是否提供多平台适配剪辑？</summary>
+          <div class="a">提供。同一主题内容可输出横版与竖版规格，并针对不同平台的观看习惯调整节奏与字幕呈现方式，属于麻d传媒内容运营支持的常规环节。</div>
+        </details>
+        <details>
+          <summary>素材版权与二次使用如何处理？</summary>
+          <div class="a">项目成片与原始素材的使用范围会在合作确认书中写明。麻d传媒默认提供成片的品牌自用授权，如涉及二次剪辑或跨渠道投放，可在沟通中补充约定。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section class="section-sm" id="voices" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">合作反馈</span>
+        <h2>品牌方与创作者怎么说</h2>
+        <p>以下为合作方在项目复盘中留下的公开评价，点赞与收藏状态仅在本页生效。</p>
+      </div>
+      <div class="comments">
+        <article class="comment">
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><b>林女士 · 餐饮品牌市场负责人</b><time datetime="2026-11-12">2026-11-12</time></div>
+          <p>麻d传媒的提案会上没有堆概念，直接给了三版不同的开头方案，还解释了各自适用的场景。成片上线后，门店在周末的到店咨询明显变多。</p>
+          <div class="actions">
+            <button type="button" class="like" data-count="26">👍 有用 26</button>
+            <button type="button" class="save">☆ 收藏</button>
+            <button type="button" class="copy" data-link="麻d传媒_合作反馈_林女士">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><b>周先生 · 独立内容创作者</b><time datetime="2026-10-30">2026-10-30</time></div>
+          <p>和麻d传媒合作过一次城市影像项目，最直接的感受是他们很在意镜头的“必要性”。很多可以拍得很炫的段落被主动删掉，最后节奏反而更顺。</p>
+          <div class="actions">
+            <button type="button" class="like" data-count="18">👍 有用 18</button>
+            <button type="button" class="save">☆ 收藏</button>
+            <button type="button" class="copy" data-link="麻d传媒_合作反馈_周先生">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar" aria-hidden="true">许</span><b>许主管 · 连锁零售品牌运营</b><time datetime="2026-10-08">2026-10-08</time></div>
+          <p>我们门店比较多，最怕拍摄流程乱。麻d传媒提前给了分店拍摄清单和动线提示，拍摄当天的沟通成本很低，这点对连锁品牌很友好。</p>
+          <div class="actions">
+            <button type="button" class="like" data-count="31">👍 有用 31</button>
+            <button type="button" class="save">☆ 收藏</button>
+            <button type="button" class="copy" data-link="麻d传媒_合作反馈_许主管">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>让麻d传媒帮你说清一个真实的故事</h2>
+        <p>无论是一次品牌形象短片，还是一整季的城市影像计划，只要你有想表达的内容，欢迎先来一次没有压力的沟通。我们会在 48 小时内给出初步的创意方向与排期建议。</p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-primary" href="#top">返回顶部了解品牌</a>
+          <button class="btn btn-ghost" type="button" id="copyContact">复制联系邮箱</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">麻d</span>麻d传媒</div>
+        <p>麻d传媒专注短视频内容制作、品牌传播与城市影像创意，用可信的镜头语言记录品牌与城市的真实关系。</p>
+      </div>
+      <div>
+        <h4>内容服务</h4>
+        <ul>
+          <li><a href="#services">品牌短视频</a></li>
+          <li><a href="#services">城市影像创意</a></li>
+          <li><a href="#services">人物与故事</a></li>
+          <li><a href="#services">内容运营支持</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于麻d传媒</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#news">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作沟通</h4>
+        <p>内容咨询与项目合作：hello@madmedia.example<br>工作时间：周一至周六 09:30 - 19:00</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 麻d传媒 · 短视频内容制作与品牌传播</span>
+      <span>城市影像创意 · 内容笔记</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "麻d传媒",
+  "alternateName": "麻d传媒内容机构",
+  "description": "麻d传媒专注短视频内容制作、品牌传播与城市影像创意，提供品牌短片、人物故事与门店纪实等内容服务。",
+  "foundingDate": "2021",
+  "areaServed": "中国",
+  "knowsAbout": ["短视频内容制作", "品牌传播", "城市影像创意", "人物访谈"],
+  "email": "hello@madmedia.example",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "麻d传媒",
+  "url": "https://www.madmedia.example/",
+  "description": "麻d传媒品牌官方网站，介绍短视频内容制作与品牌传播业务。",
+  "inLanguage": "zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav by scroll */
+  var sections = ['about','services','works','news','faq','contact'].map(function(id){return document.getElementById(id);}).filter(Boolean);
+  var links = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s && s.offsetTop <= pos) current = s; });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* Works filtering + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var text = card.textContent.toLowerCase();
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyState.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Likes */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'),10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = '👍 有用 ' + n;
+      if(liked) toast('感谢反馈，已记录你的“有用”');
+    });
+  });
+
+  /* Save */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏这条反馈' : '已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-link') || location.href;
+      var done = function(){ toast('链接已复制，可分享给同事'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done, function(){ toast('复制失败，请手动选择文本'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动选择文本'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* Copy contact email */
+  var copyContact = document.getElementById('copyContact');
+  if(copyContact){
+    copyContact.addEventListener('click', function(){
+      var email = 'hello@madmedia.example';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(email).then(function(){ toast('联系邮箱已复制：' + email); }, function(){ toast('邮箱：' + email); });
+      } else {
+        toast('邮箱：' + email);
+      }
+    });
+  }
+
+  /* Back to top */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+          </html>
